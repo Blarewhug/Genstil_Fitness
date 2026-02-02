@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Fitness App</title>
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="glass">
+  <h2>💪 Прогресс тренировок</h2>
+  <div class="progress">
+    <div class="progress-fill" id="workoutProgress"></div>
+  </div>
+</div>
+
+<div class="glass">
+  <h2>⚖️ Вес</h2>
+  <div class="progress">
+    <div class="progress-fill" id="weightProgress"></div>
+  </div>
+</div>
+
+<button class="glass button" onclick="generateWorkout()">
+  🔥 Сгенерировать тренировку
+</button>
+
+<script src="app.js"></script>
+</body>
+</html>
